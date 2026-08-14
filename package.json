@@ -1,0 +1,19 @@
+{
+  "name": "the-iec-store-bot",
+  "version": "5.0.0",
+  "description": "THE IEC Store Bot V5.0 - Discord Store/Ticket Bot voi he thong don hang, nhan vien, ca lam viec va GIF ngau nhien",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.27.0",
+    "dotenv": "^17.4.2",
+    "mongoose": "^9.9.2"
+  },
+  "license": "MIT"
+}

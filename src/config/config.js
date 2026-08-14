@@ -1,0 +1,52 @@
+require('dotenv').config();
+
+const DEFAULT_GIFS = [
+  'https://i.imgur.com/bQ46xwg.mp4',
+  'https://i.imgur.com/aY433XY.mp4',
+  'https://i.imgur.com/f3uZq16.mp4',
+  'https://i.imgur.com/sk00WE1.mp4',
+  'https://i.imgur.com/NhkbZqG.mp4',
+  'https://i.imgur.com/5RVldqV.mp4',
+  'https://i.imgur.com/4UXtU86.mp4',
+  'https://i.imgur.com/tbQDXAr.mp4',
+  'https://i.imgur.com/MBQjSnM.mp4',
+  'https://i.imgur.com/8SQPX2w.mp4',
+  'https://i.imgur.com/Qkl7EeI.mp4',
+  'https://i.imgur.com/fw5kHp9.mp4',
+  'https://i.imgur.com/R4hPDc1.mp4',
+  'https://i.imgur.com/lLH6B2a.mp4',
+  'https://i.imgur.com/gyakJ9f.mp4',
+  'https://i.imgur.com/QJY8O0D.mp4',
+  'https://i.imgur.com/IMpkdDt.mp4',
+  'https://i.imgur.com/AaMJYXC.mp4',
+  'https://i.imgur.com/Uwgyysy.mp4',
+  'https://i.imgur.com/Bvfe2m2.mp4',
+];
+
+module.exports = {
+  TOKEN: process.env.DISCORD_TOKEN,
+  CLIENT_ID: process.env.CLIENT_ID,
+  GUILD_ID: process.env.GUILD_ID,
+  MONGODB_URI: process.env.MONGODB_URI,
+  OWNER_IDS: (process.env.OWNER_IDS || '').split(',').map(s => s.trim()).filter(Boolean),
+  PREFIX: process.env.DEFAULT_PREFIX || '!',
+  DEFAULT_GIFS,
+  COLORS: {
+    PRIMARY: 0x5865f2,
+    SUCCESS: 0x57f287,
+    WARNING: 0xfee75c,
+    DANGER: 0xed4245,
+    DEFAULT: 0x2b2d31,
+  },
+  EMOJIS: {
+    TICKET: '🎫',
+    CLOSE: '🔒',
+    CLAIM: '🙋',
+    ADD: '➕',
+    SUCCESS: '✅',
+    ERROR: '❌',
+    MONEY: '💰',
+    STAFF: '🛠️',
+    SHIFT: '🕒',
+  },
+};
